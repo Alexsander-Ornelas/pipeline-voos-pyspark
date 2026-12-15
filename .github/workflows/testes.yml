@@ -1,0 +1,28 @@
+name: testes
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Testes unitários
+        run: pytest -q
+      - name: Pipeline completo
+        run: python main.py
+      - name: Reprocessar um mês (deve manter os mesmos totais)
+        run: python main.py --meses 2
