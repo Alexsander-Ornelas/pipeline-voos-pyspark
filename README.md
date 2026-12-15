@@ -29,7 +29,7 @@ Números gerados por `python main.py` com os dados de 2013:
 | Atrasos de manhã, à tarde e à noite | 15,3% · 27,9% · 34,9% |
 | Atrasos sem chuva e com chuva | 22,8% · 48,6% |
 
-Voar cedo reduz bastante a chance de atraso. Com chuva na hora da partida, o percentual de atraso é cerca do dobro. Isso mostra associação, não prova que a chuva seja a única causa.
+Voos da manhã atrasam bem menos que os da noite. Com chuva na hora da partida, o percentual de atraso é cerca do dobro. Isso mostra associação, não prova que a chuva seja a causa.
 
 ## Problemas encontrados nos dados
 
